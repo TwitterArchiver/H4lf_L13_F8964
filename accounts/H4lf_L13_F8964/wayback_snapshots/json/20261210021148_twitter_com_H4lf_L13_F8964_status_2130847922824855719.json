@@ -1,0 +1,478 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1790275346899554304",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1557785127459045376",
+          "name": "Alberto Núñez Feijóo"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "id": "1557785127459045376",
+          "name": "Alberto Núñez Feijóo"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1516798152279425028",
+          "name": "Spain politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1518658080736612352",
+          "name": "Spain political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1557785127459045376",
+          "name": "Alberto Núñez Feijóo"
+        }
+      }
+    ],
+    "conversation_id": "2130847922824855719",
+    "created_at": "2026-12-10T02:11:48.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T03:11:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130847922824855719"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/noticiaslgbtma…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/noticiaslgbtmas/status/2130499842619080985",
+          "start": 16,
+          "url": "https://t.co/V1XjWrrw6S"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130847922824855719",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130499842619080985",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "进步需要很多年，倒车只需要一天 https://t.co/V1XjWrrw6S"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 616,
+        "media_key": "3_2130498770899267584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZENWCHbcAA2ocN.png",
+        "width": 615
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1790275346899554304",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1557785127459045376",
+              "name": "Alberto Núñez Feijóo"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1557785127459045376",
+              "name": "Alberto Núñez Feijóo"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1516798152279425028",
+              "name": "Spain politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518658080736612352",
+              "name": "Spain political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1557785127459045376",
+              "name": "Alberto Núñez Feijóo"
+            }
+          }
+        ],
+        "conversation_id": "2130847922824855719",
+        "created_at": "2026-12-10T02:11:48.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T03:11:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130847922824855719"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/noticiaslgbtma…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/noticiaslgbtmas/status/2130499842619080985",
+              "start": 16,
+              "url": "https://t.co/V1XjWrrw6S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130847922824855719",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130499842619080985",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "进步需要很多年，倒车只需要一天 https://t.co/V1XjWrrw6S"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130498770899267584"
+          ]
+        },
+        "author_id": "2431427114",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1557785127459045376",
+              "name": "Alberto Núñez Feijóo"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1557785127459045376",
+              "name": "Alberto Núñez Feijóo"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1516798152279425028",
+              "name": "Spain politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518658080736612352",
+              "name": "Spain political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1557785127459045376",
+              "name": "Alberto Núñez Feijóo"
+            }
+          }
+        ],
+        "conversation_id": "2130499842619080985",
+        "created_at": "2026-12-09T03:08:39.000Z",
+        "display_text_range": [
+          0,
+          267
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T04:08:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130499842619080985"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0tiXztdAsR",
+              "end": 291,
+              "expanded_url": "https://x.com/NoticiasLGBTmas/status/2130499842619080985/photo/1",
+              "media_key": "3_2130498770899267584",
+              "start": 268,
+              "url": "https://t.co/0tiXztdAsR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130499842619080985",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2130498770899267584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 210,
+          "impression_count": 201485,
+          "like_count": 1597,
+          "quote_count": 173,
+          "reply_count": 200,
+          "retweet_count": 293
+        },
+        "reply_settings": "everyone",
+        "text": "Feijóo va a derogar la ley trans de España. \n\nEn entrevista para medios, el líder de los conservadores y quien se convertirá en presidente de España, aseguró que eliminará esta normativa que permite cambiar nombre y género en documentos de identidad libremente. Hilo. https://t.co/0tiXztdAsR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-14T06:58:07.000Z",
+        "description": "赛博黄皮子。                                 我们做的都是你不敢做的，我们说的都是你不敢说的，我们想的都是你不敢想的。 我们都是睚眦必报的，我们出手都是要见血的 ////////////商务三陪。🚪89单次图包64 非顺直男酌情降价////////////// ! 现接受定制服务",
+        "id": "1790275346899554304",
+        "is_identity_verified": false,
+        "location": "The pathway of no return",
+        "most_recent_tweet_id": "2130847922824855719",
+        "name": "asuka 🏳️‍⚧️🍥🏳️‍🌈🏴",
+        "pinned_tweet_id": "1926955766629474549",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1790275346899554304/1745386507",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1953772921652228097/ZqPFazZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 897,
+          "following_count": 1415,
+          "like_count": 8718,
+          "listed_count": 2,
+          "media_count": 585,
+          "tweet_count": 5604
+        },
+        "url": "",
+        "username": "H4lf_L13_F8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-04-07T04:02:08.000Z",
+        "description": "Siguenos y mantente al tanto de lo que sucede en Jalisco y el mundo.  🏳️‍🌈",
+        "id": "2431427114",
+        "is_identity_verified": false,
+        "location": "Guadalajara, Jalisco",
+        "most_recent_tweet_id": "2130499851976610221",
+        "name": "Noticias LGBT+",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2431427114/1546619558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/989978980085252097/LoNwxfjH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20480,
+          "following_count": 7166,
+          "like_count": 1306,
+          "listed_count": 51,
+          "media_count": 3164,
+          "tweet_count": 13339
+        },
+        "url": "",
+        "username": "NoticiasLGBTmas",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

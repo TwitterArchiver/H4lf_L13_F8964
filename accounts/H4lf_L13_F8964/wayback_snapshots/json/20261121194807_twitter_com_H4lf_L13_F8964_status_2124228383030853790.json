@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1790275346899554304",
+    "conversation_id": "2124228383030853790",
+    "created_at": "2026-11-21T19:48:07.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T20:48:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124228383030853790"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2060379804176936961",
+          "start": 3,
+          "username": "BFqwq888"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124228383030853790",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123815842219688155",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @BFqwq888: 11月19号晚上，我本来想骑电动车找我朋友玩，结果骑到小区门口，发现之前把我3次绑架到戒网瘾学校的面包车就停在我们小区门口，我如果晚10分钟下楼就被抓走了，然后我跑路到其他城市，整理证据剪成视频发到网上，结果戒网瘾学校校长打电话让我删帖，说“无论你走…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123815825756884992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlPPbaXkAA_Xr3.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123815825777864704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlPPbfXsAAC4KD.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1790275346899554304",
+        "conversation_id": "2124228383030853790",
+        "created_at": "2026-11-21T19:48:07.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T20:48:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124228383030853790"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2060379804176936961",
+              "start": 3,
+              "username": "BFqwq888"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124228383030853790",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123815842219688155",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @BFqwq888: 11月19号晚上，我本来想骑电动车找我朋友玩，结果骑到小区门口，发现之前把我3次绑架到戒网瘾学校的面包车就停在我们小区门口，我如果晚10分钟下楼就被抓走了，然后我跑路到其他城市，整理证据剪成视频发到网上，结果戒网瘾学校校长打电话让我删帖，说“无论你走…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123815825756884992",
+            "3_2123815825777864704"
+          ]
+        },
+        "author_id": "2060379804176936961",
+        "conversation_id": "2123815842219688155",
+        "created_at": "2026-11-20T16:28:50.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T17:28:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123815842219688155"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/W15XO4TWkf",
+              "end": 165,
+              "expanded_url": "https://x.com/BFqwq888/status/2123815842219688155/photo/1",
+              "media_key": "3_2123815825756884992",
+              "start": 142,
+              "url": "https://t.co/W15XO4TWkf"
+            },
+            {
+              "display_url": "pic.x.com/W15XO4TWkf",
+              "end": 165,
+              "expanded_url": "https://x.com/BFqwq888/status/2123815842219688155/photo/2",
+              "media_key": "3_2123815825777864704",
+              "start": 142,
+              "url": "https://t.co/W15XO4TWkf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123815842219688155",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123815825756884992"
+          },
+          {
+            "media_key": "3_2123815825777864704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 12653,
+          "like_count": 272,
+          "quote_count": 4,
+          "reply_count": 42,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "11月19号晚上，我本来想骑电动车找我朋友玩，结果骑到小区门口，发现之前把我3次绑架到戒网瘾学校的面包车就停在我们小区门口，我如果晚10分钟下楼就被抓走了，然后我跑路到其他城市，整理证据剪成视频发到网上，结果戒网瘾学校校长打电话让我删帖，说“无论你走到哪里，我都能给你抓走”，求助😭 https://t.co/W15XO4TWkf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-14T06:58:07.000Z",
+        "description": "赛博黄皮子。                                 我们做的都是你不敢做的，我们说的都是你不敢说的，我们想的都是你不敢想的。 我们都是睚眦必报的，我们出手都是要见血的 ////////////商务三陪。🚪89单次图包64 非顺直男酌情降价////////////// ! 现接受定制服务",
+        "id": "1790275346899554304",
+        "is_identity_verified": false,
+        "location": "The pathway of no return",
+        "most_recent_tweet_id": "2124228383030853790",
+        "name": "asuka 🏳️‍⚧️🍥🏳️‍🌈🏴",
+        "pinned_tweet_id": "1926955766629474549",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1790275346899554304/1745386507",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1953772921652228097/ZqPFazZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 904,
+          "following_count": 1420,
+          "like_count": 8832,
+          "listed_count": 2,
+          "media_count": 585,
+          "tweet_count": 5639
+        },
+        "url": "",
+        "username": "H4lf_L13_F8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-29T15:17:45.000Z",
+        "description": "谢谢你愿意了解我❤️\n全网30K+粉丝自媒体博主，QQ交流群 \n740739298",
+        "id": "2060379804176936961",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124165138307772740",
+        "name": "北风qwq Eric Liu",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102797700370694145/pcENl1my_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49,
+          "following_count": 29,
+          "like_count": 95,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 56
+        },
+        "url": "",
+        "username": "BFqwq888",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
